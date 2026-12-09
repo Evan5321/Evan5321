@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:03:56+00:00",
+  "generated_at": "2026-12-09T03:34:11+00:00",
   "user": {
     "login": "Evan5321",
     "name": "Evan Lai",
@@ -10,33 +10,40 @@
     "stars": 3,
     "forks": 0,
     "followers": 0,
-    "commits": 75
+    "commits": 76
   },
   "languages": {
     "repos": {
+      "TeX": 1,
       "Python": 4,
-      "Java": 1,
       "Jupyter Notebook": 1,
       "TypeScript": 1
     },
     "bytes": {
+      "TeX": 71952,
+      "Java": 51103,
+      "C++": 39183,
+      "PLpgSQL": 8079,
+      "C": 1931,
       "Python": 669204,
       "JavaScript": 160310,
       "CSS": 19008,
       "PowerShell": 6776,
       "Shell": 3677,
       "HTML": 60713,
-      "Java": 51103,
-      "TeX": 48536,
-      "C++": 39183,
-      "PLpgSQL": 8079,
-      "C": 1931,
       "Jupyter Notebook": 175158,
       "TypeScript": 345626,
       "Rust": 4128
     }
   },
   "projects": [
+    {
+      "name": "Notes",
+      "description": "",
+      "language": "TeX",
+      "stars": 1,
+      "updated_at": "2026-12-08T10:05:24Z"
+    },
     {
       "name": "MapCreator",
       "description": "",
@@ -49,14 +56,7 @@
       "description": "",
       "language": "Python",
       "stars": 0,
-      "updated_at": "2026-12-07T00:03:48Z"
-    },
-    {
-      "name": "Notes",
-      "description": "",
-      "language": "Java",
-      "stars": 1,
-      "updated_at": "2026-11-30T10:59:08Z"
+      "updated_at": "2026-12-08T06:03:57Z"
     },
     {
       "name": "MLLearningDatabase",
@@ -77,7 +77,7 @@
       "description": "",
       "language": "Python",
       "stars": 0,
-      "updated_at": "2026-12-08T02:54:31Z"
+      "updated_at": "2026-12-08T15:05:01Z"
     },
     {
       "name": "CaiMa-OpenCV",
